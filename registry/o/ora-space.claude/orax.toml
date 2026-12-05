@@ -3,7 +3,7 @@ title = "Claude Code"
 identifier = "ora-space.claude"
 namespace = "official"
 kind = "agent"
-version = "0.4.18"
+version = "0.4.20"
 description = "Ora Space Claude Code Agent"
 homepage = "https://github.com/ora-space/claude-code-agent"
 license = "Apache-2.0"
@@ -15,20 +15,20 @@ copy = "agent-configuration.json"
 
 [[targets]]
 target = "x86_64-pc-windows-msvc"
-url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.18/ora-space.claude-v0.4.18-x86_64-pc-windows-msvc.orax"
-sha256 = "da5c6980a023eca0d656597e09334686b349fdd7e30cfee53bdd894cb5c3a9d1"
+url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.20/ora-space.claude-v0.4.20-x86_64-pc-windows-msvc.orax"
+sha256 = "ed6b9e47226c45ac065d8e1cee544088941a002cff7e01f8380fd306d887891f"
 
 [[targets]]
 target = "aarch64-apple-darwin"
-url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.18/ora-space.claude-v0.4.18-aarch64-apple-darwin.orax"
-sha256 = "525190d98cc040f96bacaaa1d476fc997e7faf58c22adef0e9a595eeb3f00969"
+url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.20/ora-space.claude-v0.4.20-aarch64-apple-darwin.orax"
+sha256 = "ed271d4d2a61dc2220245768fe3f9874c4e33f6183dee7ed2b50f2edb46695c9"
 
 [[targets]]
 target = "x86_64-unknown-linux-gnu"
-url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.18/ora-space.claude-v0.4.18-x86_64-unknown-linux-gnu.orax"
-sha256 = "aa4e14bd0eb190842ca04ba09171de048fde7fcdaf528d4de3422ee607649d23"
+url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.20/ora-space.claude-v0.4.20-x86_64-unknown-linux-gnu.orax"
+sha256 = "94a3376858cb74608e34acc4aaeb966f3ef1822487e9fde439e78734973c81d2"
 
 [[targets]]
 target = "aarch64-unknown-linux-gnu"
-url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.18/ora-space.claude-v0.4.18-aarch64-unknown-linux-gnu.orax"
-sha256 = "a7199005aa29193f2035c6de66bb08715d55268ea657e3ef9ec43af195869b6a"
+url = "https://github.com/ora-space/claude-code-agent/releases/download/v0.4.20/ora-space.claude-v0.4.20-aarch64-unknown-linux-gnu.orax"
+sha256 = "51507e1c8ee2515e892a976c6a2bd4aecabac1ba762853726896c65aef6423ee"
