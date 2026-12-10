@@ -3,27 +3,27 @@ title = "OpenCode"
 identifier = "ora-space.opencode"
 namespace = "official"
 kind = "agent"
-version = "0.7.0-opencode2.1"
+version = "0.7.0-opencode2.2"
 description = "Ora Space OpenCode Agent"
 homepage = "https://github.com/ora-space/opencode-agent"
 license = "Apache-2.0"
 
 [[targets]]
 target = "aarch64-apple-darwin"
-url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.1/ora-space.opencode-v0.7.0-opencode2.1-aarch64-apple-darwin.orax"
-sha256 = "891c7b270d05cbda78a5408f5522270627132dde656be94c2f2b2f4fa347bd94"
+url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.2/ora-space.opencode-v0.7.0-opencode2.2-aarch64-apple-darwin.orax"
+sha256 = "6cfa8824ced5766f981917c3f023e09e0181defef147156f99dcd61eb9041e9f"
 
 [[targets]]
 target = "x86_64-unknown-linux-gnu"
-url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.1/ora-space.opencode-v0.7.0-opencode2.1-x86_64-unknown-linux-gnu.orax"
-sha256 = "21d70f4df266d627be9346fd7cb5407b56e0583aed1f687eae03be739b00d343"
+url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.2/ora-space.opencode-v0.7.0-opencode2.2-x86_64-unknown-linux-gnu.orax"
+sha256 = "847ad57a515d260294485198e34e826bfeed2c1d2ccba5e385d89cec8b99713a"
 
 [[targets]]
 target = "aarch64-unknown-linux-gnu"
-url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.1/ora-space.opencode-v0.7.0-opencode2.1-aarch64-unknown-linux-gnu.orax"
-sha256 = "2283a1e1b2e999acad5d900ebabef7fc10b24d4045feca1299ba6b6a8e58ecb7"
+url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.2/ora-space.opencode-v0.7.0-opencode2.2-aarch64-unknown-linux-gnu.orax"
+sha256 = "f0957ae3e71106acb55b21efb00e4dff4b04d862e2930631006b00b656ab9915"
 
 [[targets]]
 target = "x86_64-pc-windows-msvc"
-url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.1/ora-space.opencode-v0.7.0-opencode2.1-x86_64-pc-windows-msvc.orax"
-sha256 = "b04d808de384e8e4d0c4d8ff5f9342b7ec3a0f239bc7f41705a90a49287ed9ed"
+url = "https://github.com/ora-space/opencode-agent/releases/download/v0.7.0-opencode2.2/ora-space.opencode-v0.7.0-opencode2.2-x86_64-pc-windows-msvc.orax"
+sha256 = "f61eaea3b6be5f8ce49102ade774f750f13e18cbbd2783d8e8abb57cbcd88a49"
